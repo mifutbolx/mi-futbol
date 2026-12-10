@@ -1,35 +1,12 @@
 <!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#101827">
-  <title>MiFútbol — resultados y análisis</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<header class="topbar">
-  <a class="brand" href="#"><span class="brand-mark">⚽</span><span>MI<span>FÚTBOL</span></span></a>
-  <div class="top-actions"><span class="live-dot"></span><span id="updated">Preparando datos…</span><button id="refresh" class="icon-btn" title="Actualizar">↻</button></div>
-</header>
-<div class="layout">
-  <aside class="sidebar">
-    <div class="side-label">MENÚ PRINCIPAL</div>
-    <button class="nav active" data-view="scores">▦ <span>Partidos</span></button>
-    <button class="nav" data-view="standings">▤ <span>Clasificaciones</span></button>
-    <button class="nav" data-view="favorites">☆ <span>Mis favoritos</span></button>
-    <div class="side-note"><b>MI FÚTBOL</b><p>Resultados, estadísticas y tendencias en un solo lugar.</p></div>
-  </aside>
-  <main>
-    <section class="hero"><div><p class="eyebrow">CENTRO DE PARTIDOS</p><h1>Fútbol en directo</h1><p class="sub">Sigue los encuentros y consulta sus datos.</p></div><div class="hero-ball">⚽</div></section>
-    <div class="tabs"><button class="tab selected" data-filter="all">Todos</button><button class="tab" data-filter="live">En directo</button><button class="tab" data-filter="scheduled">Próximos</button><button class="tab" data-filter="finished">Finalizados</button></div>
-    <div class="toolbar"><input id="search" placeholder="Buscar equipo o competición…" aria-label="Buscar"><select id="league"><option value="">Todas las ligas</option></select></div>
-    <div id="notice" class="notice">Conecta una fuente de datos para mostrar partidos reales. No se mostrarán marcadores inventados.</div>
-    <div id="matches" class="matches"><div class="empty">Cargando partidos…</div></div>
-    <section id="standings-view" class="hidden"><div class="section-head"><div><p class="eyebrow">TABLA DE POSICIONES</p><h2>Clasificaciones</h2></div><select id="standingsLeague"><option value="PD">LaLiga</option><option value="PL">Premier League</option><option value="SA">Serie A</option><option value="BL1">Bundesliga</option><option value="FL1">Ligue 1</option></select></div><div id="standings" class="panel">Selecciona una competición para consultar la tabla.</div></section>
-    <section id="favorites-view" class="hidden"><div class="section-head"><div><p class="eyebrow">TU SELECCIÓN</p><h2>Mis favoritos</h2></div></div><div id="favorite-list" class="matches"></div></section>
-    <footer>Datos deportivos sujetos a disponibilidad de la fuente. Las predicciones son estimaciones estadísticas, no garantías.</footer>
-  </main>
-</div>
-<div id="modal" class="modal hidden"><div class="modal-card"><button id="closeModal" class="close">×</button><div id="modalContent"></div></div></div>
-<script src="app.js"></script>
-</body></html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><title>MI FÚTBOL — resultados y análisis</title><meta name="description" content="Resultados, estadísticas y análisis de fútbol de múltiples competiciones."><link rel="stylesheet" href="styles.css"></head><body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">⚽</span><span>MI<span>FÚTBOL</span></span></a><div class="top-actions"><span class="live-dot"></span><span id="updated">Preparando datos…</span><button id="refresh" class="icon-btn" title="Actualizar">↻</button></div></header>
+<div class="layout"><aside class="sidebar"><div class="side-label">MENÚ PRINCIPAL</div><button class="nav active" data-view="scores">▦ <span>Partidos</span></button><button class="nav" data-view="standings">▤ <span>Clasificaciones</span></button><button class="nav" data-view="favorites">☆ <span>Mis favoritos</span></button><div class="side-note"><b>MI FÚTBOL</b><p>Competiciones de todo el mundo y estadísticas cuando estén disponibles.</p></div></aside>
+<main><section class="hero"><div><p class="eyebrow">CENTRO DE PARTIDOS</p><h1>Todo el fútbol</h1><p class="sub">Resultados, calendario, clasificaciones y análisis estadístico.</p></div><div class="hero-ball">⚽</div></section>
+<div class="tabs"><button class="tab selected" data-filter="all">Todos</button><button class="tab" data-filter="scheduled">Próximos</button><button class="tab" data-filter="finished">Finalizados</button></div>
+<div class="toolbar"><input id="search" placeholder="Buscar equipo…" aria-label="Buscar equipo"><select id="league"><option value="">Cargando competiciones…</option></select></div>
+<div id="notice" class="notice">Conectando con el catálogo de competiciones…</div><div id="matches" class="matches"><div class="empty">Cargando partidos…</div></div>
+<section id="standings-view" class="hidden"><div class="section-head"><div><p class="eyebrow">TABLA DE POSICIONES</p><h2>Clasificaciones</h2></div><select id="standingsLeague"></select></div><div id="standings" class="panel">Selecciona una competición.</div></section>
+<section id="favorites-view" class="hidden"><div class="section-head"><div><p class="eyebrow">TU SELECCIÓN</p><h2>Mis favoritos</h2></div></div><div id="favorite-list" class="matches"></div></section>
+<footer>Fuente principal: open-matchday. Datos informativos de uso no comercial con atribución. Actualización diaria, no en directo. Los datos ausentes se muestran como — y nunca como cero. Las clasificaciones calculadas pueden ser parciales.</footer></main></div>
+<div id="modal" class="modal hidden"><div class="modal-card"><button id="closeModal" class="close">×</button><div id="modalContent"></div></div></div><script src="app.js"></script></body></html>
